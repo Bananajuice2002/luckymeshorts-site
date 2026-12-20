@@ -1,0 +1,44 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy - Lucky Me Autopilot</title><link rel="stylesheet" href="style.css"><link rel="icon" href="logo.png"></head><body>
+<header class="top"><div class="bar"><img class="logo" src="logo.png" alt="Lucky Me Shorts logo"><a class="name" href="index.html">Lucky Me Autopilot</a>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://www.youtube.com/@luckymeshorts">YouTube channel</a></nav></div></header>
+<main><div class="doc"><h1>Privacy Policy</h1><p class="meta">Lucky Me Autopilot &middot; Effective December 20, 2026 &middot; Last updated December 20, 2026</p>
+<p>This policy explains how Lucky Me Autopilot (&ldquo;the app&rdquo;, &ldquo;we&rdquo;), the internal publishing tool of the Lucky Me Shorts YouTube channel, accesses, uses, stores and deletes information. The app is operated by an individual developer and is used only to manage our own channel.</p>
+
+<h2>1. YouTube API Services</h2>
+<p class="callout">Lucky Me Autopilot uses <b>YouTube API Services</b>. By using the app you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> (https://www.youtube.com/t/terms). Google&rsquo;s handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> (https://policies.google.com/privacy).</p>
+
+<h2>2. Information we access through YouTube API Services</h2>
+<p>When the channel owner authorizes the app with Google OAuth, the app requests these scopes:</p>
+<ul><li><code>youtube.upload</code> &ndash; to upload our own Shorts to the Lucky Me Shorts channel (videos.insert).</li>
+<li><code>youtube.readonly</code> &ndash; to confirm the connected channel is Lucky Me Shorts (channels.list, mine=true), to read view statistics of our own uploaded videos (videos.list), and to look up public view counts of a few Shorts that match a topic keyword (search.list and videos.list) so we can judge interest in a topic.</li></ul>
+<p>Separately, the owner signs in once with the <code>spreadsheets</code> scope so the app can write its own work log to a private Google Sheet that the owner created. No other Google data is read.</p>
+<p>The app does not access comments, subscribers&rsquo; identities, messages, private videos of other channels, or any personal information about viewers.</p>
+
+<h2>3. How we use the information</h2>
+<ul><li>Uploading videos and setting their title, description, tags and publish time on our channel.</li>
+<li>Recording the video ID and view count of our own uploads to decide which kinds of topics to make next.</li>
+<li>Using aggregate public view counts (a single number per keyword) to rank topic ideas.</li></ul>
+<p>We do not sell, rent or share YouTube data with third parties, and we do not use it for advertising.</p>
+
+<h2>4. Storage and retention</h2>
+<ul><li><b>OAuth tokens</b> are stored only on our private server, readable only by the app&rsquo;s system user, and are never shared.</li>
+<li><b>Our own video IDs, titles and view counts</b> are kept in a private Google Sheet owned by the channel owner, for as long as the video stays on the channel.</li>
+<li><b>Public view counts for topic keywords</b> are stored as one rounded number per keyword and are deleted or refreshed within 30 days.</li>
+<li>Rendered video files on the server are deleted after upload, and in any case after 30 days.</li></ul>
+
+<h2>5. Sharing</h2>
+<p>We do not share YouTube API data with anyone. Video scripts are written with the help of an AI text service (Anthropic); only the topic and script text are sent to it, never YouTube user data or tokens.</p>
+
+<h2>6. Cookies and device information</h2>
+<p>The app has no public user interface, sets no cookies and does not store or read information on users&rsquo; devices. This website uses no cookies, analytics or trackers.</p>
+
+<h2>7. Revoking access and deleting data</h2>
+<ul><li>You can revoke the app&rsquo;s access to a Google account at any time from the Google security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. Once access is revoked the app can no longer upload or read any data, and its stored token stops working.</li>
+<li>To ask us to delete any stored data related to your account, email <a href="mailto:aleks@servada.io">aleks@servada.io</a>. We delete it within 7 days of the request and confirm by email. Stored API data is also deleted within 30 days after access is revoked.</li></ul>
+
+<h2>8. Children</h2><p>The app is not directed to children and does not knowingly collect information from anyone.</p>
+<h2>9. Changes</h2><p>We will post any change to this policy on this page and update the date above.</p>
+<h2>10. Contact</h2><p>Questions: <a href="mailto:aleks@servada.io">aleks@servada.io</a>.</p></div></main>
+<footer><span>&copy; 2026 Lucky Me Shorts</span><div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:aleks@servada.io">Contact</a></div>
+<span class="yt-note">Uses YouTube API Services <svg viewBox="0 0 90 20" xmlns="http://www.w3.org/2000/svg" aria-label="YouTube"><rect x="0" y="0" width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/><text x="31" y="15.5" font-family="Roboto,Arial,sans-serif" font-weight="700" font-size="15" letter-spacing="-0.5" fill="#0f0f0f">YouTube</text></svg></span></footer></body></html>
